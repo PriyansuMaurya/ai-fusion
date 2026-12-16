@@ -17,16 +17,16 @@
     "description": "Gemini is a large language model that can generate text, translate languages, write different kinds of creative content, answer your questions in an informative way, summarize text, work with images and code, and be personalized and collaborative. It can be used for a variety of purposes, such as understanding the main points of a text, getting a quick overview of a topic, generating ideas, brainstorming, answering questions, working with images and code.",
     "url": "https://gemini.google.com/",
     "tags": [
-      "large-language-model", 
-      "llm", 
-      "chatbot", 
-      "virtual-assistant", 
-      "natural-language-processing", 
+      "large-language-model",
+      "llm",
+      "chatbot",
+      "virtual-assistant",
+      "natural-language-processing",
       "nlp",
-      "generative-text", 
-      "creative-writing", 
-      "question-answering", 
-      "summarization", 
+      "generative-text",
+      "creative-writing",
+      "question-answering",
+      "summarization",
       "translation"
     ]
   },
@@ -164,7 +164,7 @@
       "music-practice",
       "music-creation",
       "music-remixing"
-  ]
+    ]
   },
   {
     "title": "Lensa",
@@ -181,7 +181,7 @@
       "stickers",
       "text",
       "photo-enhancement"
-  ]
+    ]
   },
   {
     "title": "Otter.ai",
@@ -193,7 +193,7 @@
       "interview-transcription",
       "podcast-transcription",
       "speech-to-text"
-  ]
+    ]
   },
   {
     "title": "Framer AI",
@@ -205,7 +205,7 @@
       "responsive-websites",
       "customizable-websites",
       "collaborative-websites"
-  ]
+    ]
   },
   {
     "title": "Luma AI",
@@ -217,7 +217,7 @@
       "responsive-websites",
       "customizable-websites",
       "collaborative-websites"
-  ]
+    ]
   },
   {
     "title": "Rix",
@@ -228,7 +228,7 @@
       "Large-Language Model",
       "Search-Companion",
       "easy-web-search"
-  ]
+    ]
   },
   {
     "title": "SlidesAI",
@@ -245,33 +245,33 @@
     ]
   },
   {
-      "title": "Google AI Studio",
-      "description": "Google AI Studio is a platform designed to help users create and manage AI models and applications. It offers a variety of tools and features, including API keys, real-time streaming, starter apps, model tuning, and a prompt gallery. Users can also access API documentation, a developer forum, and a changelog to stay updated with the latest developments.",
-      "url": "https://aistudio.google.com/prompts/new_chat",
-      "tags": [
-        "AI",
-        "AI-models",
-        "AI-applications",
-        "API-keys",
-        "Real-time-streaming",
-        "Model-tuning",
-        "Prompt-gallery",
-        "Google"
-      ]
+    "title": "Google AI Studio",
+    "description": "Google AI Studio is a platform designed to help users create and manage AI models and applications. It offers a variety of tools and features, including API keys, real-time streaming, starter apps, model tuning, and a prompt gallery. Users can also access API documentation, a developer forum, and a changelog to stay updated with the latest developments.",
+    "url": "https://aistudio.google.com/prompts/new_chat",
+    "tags": [
+      "AI",
+      "AI-models",
+      "AI-applications",
+      "API-keys",
+      "Real-time-streaming",
+      "Model-tuning",
+      "Prompt-gallery",
+      "Google"
+    ]
   },
   {
-      "title": "Claude",
-      "description": "Claude is a next-generation AI assistant built by Anthropic. It is designed to be safe, accurate, and secure, helping users create and manage various tasks such as drafting and iterating on websites, graphics, documents, and code. Claude is available on the web, iOS, and Android platforms.",
-      "url": "https://claude.ai/",
-      "tags": [
-        "AI",
-        "AI-assistant",
-        "AI-chatbot",
-        "Anthropic",
-        "Web",
-        "iOS",
-        "Android"
-      ]
+    "title": "Claude",
+    "description": "Claude is a next-generation AI assistant built by Anthropic. It is designed to be safe, accurate, and secure, helping users create and manage various tasks such as drafting and iterating on websites, graphics, documents, and code. Claude is available on the web, iOS, and Android platforms.",
+    "url": "https://claude.ai/",
+    "tags": [
+      "AI",
+      "AI-assistant",
+      "AI-chatbot",
+      "Anthropic",
+      "Web",
+      "iOS",
+      "Android"
+    ]
   },
   {
     "title": "NotebookLM",
@@ -299,6 +299,18 @@
       "mcp",
       "developer-tools"
     ]
+  },
+  {
+    "title": "Health Vietnam",
+    "description": "Open 15-language medical and nutrition reference directory (CC BY 4.0) featuring 5 installable SKILL.md clinical/nutrition agent skills, 16 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI lab units), and a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) for informational, non-diagnostic reference.",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "tags": [
+      "health",
+      "medical",
+      "nutrition",
+      "mcp",
+      "agent-skills",
+      "clinical-calculators"
+    ]
   }
 ]
-
