@@ -299,6 +299,16 @@
       "mcp",
       "developer-tools"
     ]
+  },
+  {
+    "title": "Agent Parts MCP server",
+    "description": "Find agent tools by interface and check their documentation using two read-only MCP tools. A Python example repeats the same seven lookups with four clients without a model or an API key.",
+    "url": "https://agentparts.dev/data/mcp/",
+    "tags": [
+      "mcp",
+      "developer-tools",
+      "python"
+    ]
   }
 ]
 
