@@ -302,7 +302,7 @@
   },
   {
     "title": "Agent Parts MCP server",
-    "description": "Find agent tools by interface and check their documentation using two read-only MCP tools. A Python example repeats the same seven lookups with four clients without a model or an API key.",
+    "description": "Search for agent tools by interface with search_tools, then use get_tool to check a tool’s setup notes and sources. A Python example runs the same seven read-only lookups with four MCP clients, without a model or API key.",
     "url": "https://agentparts.dev/data/mcp/",
     "tags": [
       "mcp",
